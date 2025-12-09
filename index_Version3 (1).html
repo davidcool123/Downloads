@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8"/>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+        <title>Story Generator</title>
+        <link rel="stylesheet" href="style.css"/>
+    </head>
+    <body>
+        <h1>Mini Story Generator</h1>
+
+        <div class="input-container">
+            <label for="name">Name:</label>
+            <input type="text" id="name" placeholder="Enter a name"/>
+
+            <!-- Added input for Place -->
+            <label for="place">Place:</label>
+            <input type="text" id="place" placeholder="Enter a magical place"/>
+
+            <!-- Added input for Creature -->
+            <label for="creature">Creature:</label>
+            <input type="text" id="creature" placeholder="Enter a fantasy creature"/>
+
+            <!-- Added input for Magical Object -->
+            <label for="object">Magical Object:</label>
+            <input type="text" id="object" placeholder="Enter a magical object"/>
+        </div>
+
+        <button id="generateBtn">Generate Story</button>
+
+        <p id="storyOutput"></p>
+
+        <script src="script.js"></script>
+    </body>
+</html>

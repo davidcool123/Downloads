@@ -1,0 +1,688 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:icalendar-ruby
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:David Peterson Calendar (Canvas)
+X-WR-CALDESC:Calendar events for the user\, David Peterson
+BEGIN:VEVENT
+DTSTAMP:20250822T154300Z
+UID:event-assignment-960782
+DTSTART:20250801T180000Z
+DTEND:20250801T180000Z
+CLASS:PUBLIC
+DESCRIPTION:L106 Policy Form\n\nBLACK DAY DUE: MONDAY\, AUG. 4TH @2pm\n\nGO
+ LD DAY DUE: TUESDAY\, AUG. 5TH @2pm\n\n \n\nSUBMISSION TYPE: Google Form 
+ Link\n\nClick on the link below to access the Policy Agreement. \n\n* [L1
+ 06 Policy Form] (https://docs.google.com/forms/d/e/1FAIpQLSf3aoI2Gj_g9a-vX
+ Xa90L0PN7aOZzTIq5wztuOM2ZRsQytRtQ/viewform?usp=sharing&ouid=11335677266299
+ 6819822)\n\nExtra Credit\n\n* Have your parent/legal guardian complete the
+  half sheet (given to you by Miss G) for 15 extra credit points!\n\n[Scree
+ nshot 2025-07-24 at 3.51.39 PM.png] (https://warren.instructure.com/cour
+ ses/56727/files/6216048/preview?verifier=oGDSjwQKO6lbJfx1aN3KJPvCtxEH1AVP2
+ fAagnSX)\n\n 
+SEQUENCE:0
+SUMMARY:L106 Policy Form [Ceramics - Gillam]
+URL;VALUE=URI:https://warren.instructure.com/calendar?include_contexts=cour
+ se_56727&month=08&year=2025#assignment_960782
+X-ALT-DESC;FMTTYPE=text/html:<p style="text-align: center\;"><span style="f
+ ont-size: 36pt\;"><strong>L106 Policy Form<br></strong></span></p>\n<p sty
+ le="text-align: center\;"><span style="font-size: 36pt\;"><strong><span st
+ yle="font-size: 36pt\;">BLACK DAY DUE: </span><span style="color: #000000\
+ ;"><span style="font-size: 36pt\;">MONDAY\, AUG. 4TH @2pm</span></span></s
+ trong></span></p>\n<p style="text-align: center\;"><span style="font-size:
+  36pt\;"><strong><span style="color: #000000\;"><span style="color: #bd970
+ 0\; font-size: 36pt\;">GOLD DAY DUE: TUESDAY\, AUG. 5TH @2pm</span><br></s
+ pan></strong></span><strong></strong></p>\n<p style="text-align: center\;"
+ >&nbsp\;</p>\n<p><span style="font-size: 18pt\;"><strong>SUBMISSION TYPE: 
+ Google Form Link</strong></span></p>\n<p><span style="font-size: 18pt\;">C
+ lick on the link below to access the Policy Agreement.&nbsp\; </span></p>\
+ n<ul>\n<li><a class="inline_disabled" href="https://docs.google.com/forms/
+ d/e/1FAIpQLSf3aoI2Gj_g9a-vXXa90L0PN7aOZzTIq5wztuOM2ZRsQytRtQ/viewform?usp=
+ sharing&amp\;ouid=113356772662996819822" target="_blank"><span style="font
+ -size: 24px\;"><strong>L106 Policy Form</strong></span></a></li>\n</ul>\n<
+ p><span style="font-size: 18pt\;">Extra Credit</span></p>\n<ul>\n<li><span
+  style="font-size: 18pt\;">Have your parent/legal guardian complete the ha
+ lf sheet (given to you by Miss G) for 15 extra credit points!</span></li>\
+ n</ul>\n<p><img src="https://warren.instructure.com/courses/56727/files/62
+ 16048/preview?verifier=oGDSjwQKO6lbJfx1aN3KJPvCtxEH1AVP2fAagnSX" alt="Scre
+ enshot 2025-07-24 at 3.51.39 PM.png" data-api-endpoint="https://warren.i
+ nstructure.com/api/v1/courses/56727/files/6216048" data-api-returntype="Fi
+ le" loading="lazy"></p>\n<p style="text-align: center\;">&nbsp\;</p>
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20250819T174700Z
+UID:event-assignment-930091
+DTSTART:20250801T180000Z
+DTEND:20250801T180000Z
+CLASS:PUBLIC
+DESCRIPTION:Sketchbook Cover Design\n\nBLACK DAY DUE: 7/31 @ 2PM\n\nGOLD DA
+ Y DUE: 8/1 @ 2PM\n\nSUBMISSION TYPE: photo upload\n\nFollow the instructio
+ ns in the slideshow below to complete and submit your sketchbook cover des
+ ign:\n\n[English] (https://www.canva.com/design/DAGt5nK0EiQ/wJZjnc2OHmjxqu
+ erXJb3ew/view?utm_content=DAGt5nK0EiQ&utm_campaign=designshare&utm_medium=
+ link2&utm_source=uniquelinks&utlId=hd761c098eb)\n\n[Español] (https://www
+ .canva.com/design/DAGt6hA29qY/EG0qt0J9joTyoDKkzVb_Vg/view?utm_content=DAGt
+ 6hA29qY&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&u
+ tlId=h2d2d41ce23)\n\n[Française] (https://www.canva.com/design/DAGt6vVgaP
+ M/pYYnxBk6s9wVxkD9SBO8Fw/edit?utm_content=DAGt6vVgaPM&utm_campaign=designs
+ hare&utm_medium=link2&utm_source=sharebutton)
+SEQUENCE:0
+SUMMARY:Sketchbook Cover Design [Ceramics - Gillam]
+URL;VALUE=URI:https://warren.instructure.com/calendar?include_contexts=cour
+ se_56727&month=08&year=2025#assignment_930091
+X-ALT-DESC;FMTTYPE=text/html:<p style="text-align: center\;"><span style="f
+ ont-size: 36pt\;"><strong>Sketchbook Cover Design</strong></span></p>\n<p 
+ style="text-align: center\;"><span style="font-size: 36pt\;"><strong>BLACK
+  DAY DUE: 7/31 @ 2PM</strong></span></p>\n<p style="text-align: center\;">
+ <span style="font-size: 36pt\; color: #bd9700\;"><strong>GOLD DAY DUE: 8/1
+  @ 2PM</strong></span></p>\n<p><strong><span style="font-size: 18pt\; font
+ -family: inherit\;">SUBMISSION TYPE: photo upload</span></strong></p>\n<p>
+ <span style="font-size: 18pt\; font-family: inherit\;">Follow the instruct
+ ions in the slideshow below to complete and submit your sketchbook cover d
+ esign:</span></p>\n<p><a class="inline_disabled" href="https://www.canva.c
+ om/design/DAGt5nK0EiQ/wJZjnc2OHmjxquerXJb3ew/view?utm_content=DAGt5nK0EiQ&
+ amp\;utm_campaign=designshare&amp\;utm_medium=link2&amp\;utm_source=unique
+ links&amp\;utlId=hd761c098eb" target="_blank"><span style="font-size: 18pt
+ \; font-family: inherit\;">English</span></a></p>\n<p><a class="inline_dis
+ abled" href="https://www.canva.com/design/DAGt6hA29qY/EG0qt0J9joTyoDKkzVb_
+ Vg/view?utm_content=DAGt6hA29qY&amp\;utm_campaign=designshare&amp\;utm_med
+ ium=link2&amp\;utm_source=uniquelinks&amp\;utlId=h2d2d41ce23" target="_bla
+ nk"><span style="font-size: 18pt\; font-family: inherit\;">Español</span>
+ </a></p>\n<p><a class="inline_disabled" href="https://www.canva.com/design
+ /DAGt6vVgaPM/pYYnxBk6s9wVxkD9SBO8Fw/edit?utm_content=DAGt6vVgaPM&amp\;utm_
+ campaign=designshare&amp\;utm_medium=link2&amp\;utm_source=sharebutton" ta
+ rget="_blank"><span style="font-size: 18pt\; font-family: inherit\;">Fran
+ çaise</span></a></p>
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20250822T154300Z
+UID:event-assignment-969395
+DTSTART:20250802T020000Z
+DTEND:20250802T020000Z
+CLASS:PUBLIC
+DESCRIPTION:Complete the Policies & Procedures packets with the information
+  from the slides provided below. Turn packet into Miss G when completed.\n
+ \n[English] (https://www.canva.com/design/DAGt5Ud-O04/5qZ4VppTMIVCI7FRJ5CG
+ BA/view?utm_content=DAGt5Ud-O04&utm_campaign=designshare&utm_medium=link2&
+ utm_source=uniquelinks&utlId=h5b1362ffd3)\n\n[Español] (https://www.canva
+ .com/design/DAGuFpDkH2g/mKypwQnnYD9Oo9xPocuQAg/view?utm_content=DAGuFpDkH2
+ g&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h
+ 875e786bcf)\n\n[Française] (https://www.canva.com/design/DAGuF7Xj1BE/Bx4j
+ tVDJGIBEOwUndHtgkw/view?utm_content=DAGuF7Xj1BE&utm_campaign=designshare&u
+ tm_medium=link2&utm_source=uniquelinks&utlId=h1a09c567d1)
+SEQUENCE:0
+SUMMARY:Policies & Procedures Packet [Ceramics - Gillam]
+URL;VALUE=URI:https://warren.instructure.com/calendar?include_contexts=cour
+ se_56727&month=08&year=2025#assignment_969395
+X-ALT-DESC;FMTTYPE=text/html:<p>Complete the Policies &amp\; Procedures pac
+ kets with the information from the slides provided below. Turn packet into
+  Miss G when completed.</p>\n<p><a class="inline_disabled" href="https://w
+ ww.canva.com/design/DAGt5Ud-O04/5qZ4VppTMIVCI7FRJ5CGBA/view?utm_content=DA
+ Gt5Ud-O04&amp\;utm_campaign=designshare&amp\;utm_medium=link2&amp\;utm_sou
+ rce=uniquelinks&amp\;utlId=h5b1362ffd3" target="_blank">English</a></p>\n<
+ p><a class="inline_disabled" title="Link" href="https://www.canva.com/desi
+ gn/DAGuFpDkH2g/mKypwQnnYD9Oo9xPocuQAg/view?utm_content=DAGuFpDkH2g&amp\;ut
+ m_campaign=designshare&amp\;utm_medium=link2&amp\;utm_source=uniquelinks&a
+ mp\;utlId=h875e786bcf" target="_blank">Español</a></p>\n<p><a class="inli
+ ne_disabled" title="Link" href="https://www.canva.com/design/DAGuF7Xj1BE/B
+ x4jtVDJGIBEOwUndHtgkw/view?utm_content=DAGuF7Xj1BE&amp\;utm_campaign=desig
+ nshare&amp\;utm_medium=link2&amp\;utm_source=uniquelinks&amp\;utlId=h1a09c
+ 567d1" target="_blank">Française</a></p>
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20250822T154300Z
+UID:event-assignment-override-261092
+DTSTART:20250804T180000Z
+DTEND:20250804T180000Z
+CLASS:PUBLIC
+DESCRIPTION:Pinch Pot Sculpture - Inspo Board\n\nBLACK DAY DUE: 8/4 @ 2PM\n
+ \nGOLD DAY DUE: 8/5 @ 2PM\n\nSUBMISSION TYPE: photo upload\n\nFollow the i
+ nstructions in the slides below to create and upload your inspiration boar
+ d:\n\n[English] (https://www.canva.com/design/DAGvENloeoE/OekZ_BxRsCgKv9UJ
+ cP00dw/view?utm_content=DAGvENloeoE&utm_campaign=designshare&utm_medium=li
+ nk2&utm_source=uniquelinks&utlId=h9babcc3694)\n\n[Español] (https://www.c
+ anva.com/design/DAGvEYvi5mQ/CIvih7BwYRd6oP7PZM7YOA/view?utm_content=DAGvEY
+ vi5mQ&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utl
+ Id=hffb5a1c695)
+SEQUENCE:0
+SUMMARY:Pinch Pot Sculpture - Inspiration Board (Ceramics-P03-Gillam) [Cera
+ mics - Gillam]
+URL;VALUE=URI:https://warren.instructure.com/calendar?include_contexts=cour
+ se_56727&month=08&year=2025#assignment_975507
+X-ALT-DESC;FMTTYPE=text/html:<p style="text-align: center\;"><span style="f
+ ont-size: 36pt\;"><strong>Pinch Pot Sculpture - Inspo Board</strong></span
+ ></p>\n<p style="text-align: center\;"><span style="font-size: 24pt\;"><st
+ rong>BLACK DAY DUE: 8/4 @ 2PM</strong></span></p>\n<p style="text-align: c
+ enter\;"><span style="color: #bd9700\; font-size: 24pt\;"><strong>GOLD DAY
+  DUE: 8/5 @ 2PM</strong></span></p>\n<p><span style="font-size: 18pt\;"><s
+ trong>SUBMISSION TYPE: photo upload</strong></span></p>\n<p><span style="f
+ ont-size: 18pt\;">Follow the instructions in the slides below to create an
+ d upload your inspiration board:</span></p>\n<p><span style="font-size: 18
+ pt\;"><a class="inline_disabled" href="https://www.canva.com/design/DAGvEN
+ loeoE/OekZ_BxRsCgKv9UJcP00dw/view?utm_content=DAGvENloeoE&amp\;utm_campaig
+ n=designshare&amp\;utm_medium=link2&amp\;utm_source=uniquelinks&amp\;utlId
+ =h9babcc3694" target="_blank">English</a></span></p>\n<p><span style="font
+ -size: 18pt\;"><a class="inline_disabled" href="https://www.canva.com/desi
+ gn/DAGvEYvi5mQ/CIvih7BwYRd6oP7PZM7YOA/view?utm_content=DAGvEYvi5mQ&amp\;ut
+ m_campaign=designshare&amp\;utm_medium=link2&amp\;utm_source=uniquelinks&a
+ mp\;utlId=hffb5a1c695" target="_blank">Español</a></span></p>
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20250822T154300Z
+UID:event-assignment-override-261078
+DTSTART:20250805T020000Z
+DTEND:20250805T020000Z
+CLASS:PUBLIC
+DESCRIPTION:Pinch Pot Sculpture - Vocab\n\nBLACK DAY DUE: 8/4 @ 2PM\n\nGOLD
+  DAY DUE: 8/5 @ 2PM\n\nSUBMISSION TYPE: photo upload\n\nCopy the vocabular
+ y terms from the slideshow into your sketchbook:\n\n[English] (https://www
+ .canva.com/design/DAGu1QNSxYg/9eZODXic02xgao6_Pq9Q2Q/view?utm_content=DAGu
+ 1QNSxYg&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&u
+ tlId=h0e426f8977)\n\n[Español] (https://www.canva.com/design/DAGvDvsMIn8/
+ EWFYmba6jQzhs-z6WhW4tA/view?utm_content=DAGvDvsMIn8&utm_campaign=designsha
+ re&utm_medium=link2&utm_source=uniquelinks&utlId=haec609c224)
+SEQUENCE:0
+SUMMARY:Pinch Pot Sculpture - Vocab (Ceramics-P03-Gillam) [Ceramics - Gilla
+ m]
+URL;VALUE=URI:https://warren.instructure.com/calendar?include_contexts=cour
+ se_56727&month=08&year=2025#assignment_975497
+X-ALT-DESC;FMTTYPE=text/html:<p style="text-align: center\;"><span style="f
+ ont-size: 36pt\;"><strong>Pinch Pot Sculpture - Vocab</strong></span></p>\
+ n<p style="text-align: center\;"><span style="font-size: 24pt\;"><strong>B
+ LACK DAY DUE: 8/4 @ 2PM</strong></span></p>\n<p style="text-align: center\
+ ;"><span style="color: #bd9700\; font-size: 24pt\;"><strong>GOLD DAY DUE: 
+ 8/5 @ 2PM</strong></span></p>\n<p><span style="font-size: 18pt\;"><strong>
+ SUBMISSION TYPE: photo upload</strong></span></p>\n<p><span style="font-si
+ ze: 18pt\;">Copy the vocabulary terms from the slideshow into your sketchb
+ ook:</span></p>\n<p><span style="font-size: 18pt\;"><a class="inline_disab
+ led" href="https://www.canva.com/design/DAGu1QNSxYg/9eZODXic02xgao6_Pq9Q2Q
+ /view?utm_content=DAGu1QNSxYg&amp\;utm_campaign=designshare&amp\;utm_mediu
+ m=link2&amp\;utm_source=uniquelinks&amp\;utlId=h0e426f8977" target="_blank
+ ">English</a></span></p>\n<p><span style="font-size: 18pt\;"><a class="inl
+ ine_disabled" href="https://www.canva.com/design/DAGvDvsMIn8/EWFYmba6jQzhs
+ -z6WhW4tA/view?utm_content=DAGvDvsMIn8&amp\;utm_campaign=designshare&amp\;
+ utm_medium=link2&amp\;utm_source=uniquelinks&amp\;utlId=haec609c224" targe
+ t="_blank">Español</a></span></p>
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20250824T150800Z
+UID:event-assignment-970509
+DTSTART:20250806T020000Z
+DTEND:20250806T020000Z
+CLASS:PUBLIC
+DESCRIPTION:Complete the Story Generator Project.  Submit to github and po
+ st link here.  \n\n[Starter Code] (https://github.com/narmstro2020/04_So
+ ftware_Development_Capstone_Hour_1_25-26/tree/master/01_EcmaScript6%2B/03_
+ EcmaScript%206%2B%20(ES6%2B)%20Work%20Day/Project%2001%20-%20Story%20Gener
+ ator)
+SEQUENCE:0
+SUMMARY:Project 01 - Story Generator [Software Development Capstone - (25-2
+ 6)]
+URL;VALUE=URI:https://warren.instructure.com/calendar?include_contexts=cour
+ se_56555&month=08&year=2025#assignment_970509
+X-ALT-DESC;FMTTYPE=text/html:<p>Complete the Story Generator Project.&nbsp\
+ ; Submit to github and post link here.&nbsp\;&nbsp\;<br><br><a class="inli
+ ne_disabled" href="https://github.com/narmstro2020/04_Software_Development
+ _Capstone_Hour_1_25-26/tree/master/01_EcmaScript6%2B/03_EcmaScript%206%2B%
+ 20(ES6%2B)%20Work%20Day/Project%2001%20-%20Story%20Generator" target="_bla
+ nk">Starter Code</a></p>\n
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20250824T150800Z
+UID:event-assignment-972084
+DTSTART:20250808T020000Z
+DTEND:20250808T020000Z
+CLASS:PUBLIC
+DESCRIPTION:[Assignment Information] (https://github.com/narmstro2020/04_So
+ ftware_Development_Capstone_Hour_1_25-26/tree/master/01_EcmaScript6%2B/05_
+ Project%20%232%20Build%20Day/Project%2002%20-%20Student%20Dashboard)
+SEQUENCE:0
+SUMMARY:Project 02 - Student Dashboard [Software Development Capstone - (25
+ -26)]
+URL;VALUE=URI:https://warren.instructure.com/calendar?include_contexts=cour
+ se_56555&month=08&year=2025#assignment_972084
+X-ALT-DESC;FMTTYPE=text/html:<p><a class="inline_disabled" href="https://gi
+ thub.com/narmstro2020/04_Software_Development_Capstone_Hour_1_25-26/tree/m
+ aster/01_EcmaScript6%2B/05_Project%20%232%20Build%20Day/Project%2002%20-%2
+ 0Student%20Dashboard" target="_blank">Assignment Information</a></p>\n
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20250824T151200Z
+UID:event-assignment-975574
+DTSTART:20250812T020000Z
+DTEND:20250812T020000Z
+CLASS:PUBLIC
+DESCRIPTION:[Assignment Information] (https://github.com/narmstro2020/04_So
+ ftware_Development_Capstone_Hour_1_25-26/tree/master/02_Basics%20of%20Node
+ JS/02_Project%20%233%20Build%20Day/Project%2003%20-%20Node.js%20Quiz)
+SEQUENCE:0
+SUMMARY:Project 03 - Node.js Quiz Project [Software Development Capstone - 
+ (25-26)]
+URL;VALUE=URI:https://warren.instructure.com/calendar?include_contexts=cour
+ se_56555&month=08&year=2025#assignment_975574
+X-ALT-DESC;FMTTYPE=text/html:<p><a class="inline_disabled" href="https://gi
+ thub.com/narmstro2020/04_Software_Development_Capstone_Hour_1_25-26/tree/m
+ aster/02_Basics%20of%20NodeJS/02_Project%20%233%20Build%20Day/Project%2003
+ %20-%20Node.js%20Quiz" target="_blank">Assignment Information</a></p>\n
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20250824T150800Z
+UID:event-assignment-976255
+DTSTART:20250814T020000Z
+DTEND:20250814T020000Z
+CLASS:PUBLIC
+DESCRIPTION:[Assignment Information] (https://github.com/narmstro2020/04_So
+ ftware_Development_Capstone_Hour_1_25-26/blob/master/03_Basics%20of%20Reac
+ tJS/02_Project%20%234%20Build%20Day/App.jsx)
+SEQUENCE:0
+SUMMARY:Project 04 - Counter App Project [Software Development Capstone - (
+ 25-26)]
+URL;VALUE=URI:https://warren.instructure.com/calendar?include_contexts=cour
+ se_56555&month=08&year=2025#assignment_976255
+X-ALT-DESC;FMTTYPE=text/html:<p><a class="inline_disabled" href="https://gi
+ thub.com/narmstro2020/04_Software_Development_Capstone_Hour_1_25-26/blob/m
+ aster/03_Basics%20of%20ReactJS/02_Project%20%234%20Build%20Day/App.jsx" ta
+ rget="_blank">Assignment Information</a></p>\n
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20250822T154300Z
+UID:event-assignment-override-262191
+DTSTART:20250814T180000Z
+DTEND:20250814T180000Z
+CLASS:PUBLIC
+DESCRIPTION:[TEACHER EXAMPLE] (https://sites.google.com/warren.k12.in.us/ka
+ ssgrays/ceramics/pinch-pot-sculpture)\n\n---------------------------------
+ -------------------------------------------------------------------\n\nCop
+ y and paste the following text into your Ceramics page on your portfolio:\
+ n-------------------------------------------------------------------------
+ ---\n\nIn this class\, we will be learning to create using a variety of Ce
+ ramic skills and techniques including: pinching\, coiling\, slab construct
+ ion\, wheel throwing\, glazing\, etc.\n-----------------------------------
+ --------------------------------------------------------------------------
+ ---------------------------------------------------------------\n\nTo turn
+  in:\n\n* Publish your changes\n\n* Press hyperlink button\n\n* Press copy
+ \n\n* Paste into this assignment\n\n* Submit
+SEQUENCE:0
+SUMMARY:Portfolio Practice Submission (Ceramics-P03-Gillam) [Ceramics - Gil
+ lam]
+URL;VALUE=URI:https://warren.instructure.com/calendar?include_contexts=cour
+ se_56727&month=08&year=2025#assignment_977957
+X-ALT-DESC;FMTTYPE=text/html:<h3 style="text-align: center\;" dir="ltr"><sp
+ an style="font-size: 24pt\;"><a class="inline_disabled" href="https://site
+ s.google.com/warren.k12.in.us/kassgrays/ceramics/pinch-pot-sculpture" targ
+ et="_blank"><span style="text-decoration: underline\;"><strong>TEACHER EXA
+ MPLE</strong></span></a><br><br></span><strong></strong></h3>\n<h3 style="
+ text-align: center\;" dir="ltr"><span style="text-decoration: underline\;"
+ ><strong>Copy and paste the following text into your Ceramics page on your
+  portfolio:</strong></span></h3>\n<h3 style="text-align: center\;" dir="lt
+ r"><span style="font-size: 12pt\;">In this class\, we will be learning to 
+ create using a variety of Ceramic skills and techniques including: pinchin
+ g\, coiling\, slab construction\, wheel throwing\, glazing\, etc.</span></
+ h3>\n<div style="position: relative\; width: 100%\; height: 0\; padding-to
+ p: 56.2500%\; padding-bottom: 0\; margin-top: 1.6em\; margin-bottom: 0.9em
+ \; overflow: hidden\; border-radius: 8px\;" title="embedded content"><ifra
+ me style="position: absolute\; width: 100%\; height: 100%\; top: 0\; left:
+  0\; border: none\; padding: 0\; margin: 0\;" src="https://www.canva.com/d
+ esign/DAGwba2iwPQ/Hk8jF_k7MXrD0wop1S9HJg/view?embed" loading="lazy" allowf
+ ullscreen="allowfullscreen" allow="fullscreen" data-mce-fragment="1"></ifr
+ ame></div>\n<div style="position: relative\; width: 100%\; height: 0\; pad
+ ding-top: 56.2500%\; padding-bottom: 0\;  margin-top: 1.6em\; margin-botto
+ m: 0.9em\; overflow: hidden\; border-radius: 8px\; " title="embedded conte
+ nt"><iframe style="position: absolute\; width: 100%\; height: 100%\; top: 
+ 0\; left: 0\; border: none\; padding: 0\; margin: 0\;" src="https://www.ca
+ nva.com/design/DAGwb6phGCY/ge2mnd1iSJx3ynpL3UPRuw/view?embed" loading="laz
+ y" allowfullscreen="allowfullscreen" allow="fullscreen" data-mce-fragment=
+ "1"></iframe></div>\n<p><span style="text-decoration: underline\; font-siz
+ e: 18pt\;"><strong>To turn in:</strong></span></p>\n<ul>\n<li><span style=
+ "font-size: 12pt\;">Publish your changes</span></li>\n<li><span style="fon
+ t-size: 12pt\;">Press hyperlink button</span></li>\n<li><span style="font-
+ size: 12pt\;">Press copy</span></li>\n<li><span style="font-size: 12pt\;">
+ Paste into this assignment</span></li>\n<li><span style="font-size: 12pt\;
+ ">Submit</span></li>\n</ul>
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20250824T151200Z
+UID:event-assignment-977668
+DTSTART:20250820T020000Z
+DTEND:20250820T020000Z
+CLASS:PUBLIC
+DESCRIPTION:[Assignment Information] (https://github.com/narmstro2020/04_So
+ ftware_Development_Capstone_Hour_1_25-26/blob/master/03_Basics%20of%20Reac
+ tJS/05_Project%20%235%20Build%20Day/App.jsx)
+SEQUENCE:0
+SUMMARY:Project 05 - Toggle Viewer App [Software Development Capstone - (25
+ -26)]
+URL;VALUE=URI:https://warren.instructure.com/calendar?include_contexts=cour
+ se_56555&month=08&year=2025#assignment_977668
+X-ALT-DESC;FMTTYPE=text/html:<p><a class="inline_disabled" href="https://gi
+ thub.com/narmstro2020/04_Software_Development_Capstone_Hour_1_25-26/blob/m
+ aster/03_Basics%20of%20ReactJS/05_Project%20%235%20Build%20Day/App.jsx" ta
+ rget="_blank">Assignment Information</a></p>\n
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20250824T151200Z
+UID:event-assignment-978093
+DTSTART:20250822T020000Z
+DTEND:20250822T020000Z
+CLASS:PUBLIC
+DESCRIPTION:[Assignment Information] (https://github.com/narmstro2020/04_So
+ ftware_Development_Capstone_Hour_1_25-26/tree/master/03_Basics%20of%20Reac
+ tJS/07_Project%20%236%20Build%20Day)
+SEQUENCE:0
+SUMMARY:Project 06 - Dog Viewer [Software Development Capstone - (25-26)]
+URL;VALUE=URI:https://warren.instructure.com/calendar?include_contexts=cour
+ se_56555&month=08&year=2025#assignment_978093
+X-ALT-DESC;FMTTYPE=text/html:<p><a class="inline_disabled" href="https://gi
+ thub.com/narmstro2020/04_Software_Development_Capstone_Hour_1_25-26/tree/m
+ aster/03_Basics%20of%20ReactJS/07_Project%20%236%20Build%20Day" target="_b
+ lank">Assignment Information</a></p>\n
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20250824T151200Z
+UID:event-assignment-978345
+DTSTART:20250823T020000Z
+DTEND:20250823T020000Z
+CLASS:PUBLIC
+DESCRIPTION:[Assignment Information] (https://github.com/narmstro2020/04_So
+ ftware_Development_Capstone_Hour_1_25-26/tree/master/03_Basics%20of%20Reac
+ tJS/08_Project%20%237%20Build%20Day)
+SEQUENCE:0
+SUMMARY:Project 07 - Theme Switcher Plus [Software Development Capstone - (
+ 25-26)]
+URL;VALUE=URI:https://warren.instructure.com/calendar?include_contexts=cour
+ se_56555&month=08&year=2025#assignment_978345
+X-ALT-DESC;FMTTYPE=text/html:<p><a class="inline_disabled" href="https://gi
+ thub.com/narmstro2020/04_Software_Development_Capstone_Hour_1_25-26/tree/m
+ aster/03_Basics%20of%20ReactJS/08_Project%20%237%20Build%20Day" target="_b
+ lank">Assignment Information</a></p>\n
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20250822T111800Z
+UID:event-assignment-override-263099
+DTSTART:20250826T180000Z
+DTEND:20250826T180000Z
+CLASS:PUBLIC
+DESCRIPTION:How to turn in:\n\n* [English] (https://www.canva.com/design/DA
+ GwhH-jH1w/omTy3IapfLmc3ca8cc4oqg/view?utm_content=DAGwhH-jH1w&utm_campaign
+ =designshare&utm_medium=link2&utm_source=uniquelinks&utlId=ha739f07031)\n\
+ n* [Español] (https://www.canva.com/design/DAGwh3HCSpU/IutRcRVFKZuM1xHTrJ
+ aOTA/view?utm_content=DAGwh3HCSpU&utm_campaign=designshare&utm_medium=link
+ 2&utm_source=uniquelinks&utlId=h7a0958570a)\n\nSelf-Reflection Questions\n
+ \n* [English] (https://www.canva.com/design/DAGv9wlCCkI/vp-Hj8OV8gLqt3yxUK
+ rmpw/view?utm_content=DAGv9wlCCkI&utm_campaign=designshare&utm_medium=link
+ 2&utm_source=uniquelinks&utlId=hf301eea889)\n\n* [Español] (https://www.c
+ anva.com/design/DAGwy7D_k2I/o3kn-M4bWCF3MAGjX69xKQ/view?utm_content=DAGwy7
+ D_k2I&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utl
+ Id=h9aa27997cc)
+SEQUENCE:0
+SUMMARY:Pinch Pot Sculpture - Portfolio (Ceramics-P03-Gillam) [Ceramics - G
+ illam]
+URL;VALUE=URI:https://warren.instructure.com/calendar?include_contexts=cour
+ se_56727&month=08&year=2025#assignment_979010
+X-ALT-DESC;FMTTYPE=text/html:<p><strong><span style="font-size: 18pt\;">How
+  to turn in:</span></strong></p>\n<ul>\n<li><span style="font-size: 18pt\;
+ "><a class="inline_disabled" href="https://www.canva.com/design/DAGwhH-jH1
+ w/omTy3IapfLmc3ca8cc4oqg/view?utm_content=DAGwhH-jH1w&amp\;utm_campaign=de
+ signshare&amp\;utm_medium=link2&amp\;utm_source=uniquelinks&amp\;utlId=ha7
+ 39f07031" target="_blank">English</a></span></li>\n<li><span style="font-s
+ ize: 18pt\;"><a class="inline_disabled" href="https://www.canva.com/design
+ /DAGwh3HCSpU/IutRcRVFKZuM1xHTrJaOTA/view?utm_content=DAGwh3HCSpU&amp\;utm_
+ campaign=designshare&amp\;utm_medium=link2&amp\;utm_source=uniquelinks&amp
+ \;utlId=h7a0958570a" target="_blank">Español</a></span></li>\n</ul>\n<p><
+ strong><span style="font-size: 18pt\;">Self-Reflection Questions</span></s
+ trong></p>\n<ul>\n<li><a class="inline_disabled" href="https://www.canva.c
+ om/design/DAGv9wlCCkI/vp-Hj8OV8gLqt3yxUKrmpw/view?utm_content=DAGv9wlCCkI&
+ amp\;utm_campaign=designshare&amp\;utm_medium=link2&amp\;utm_source=unique
+ links&amp\;utlId=hf301eea889" target="_blank"><span style="font-size: 18pt
+ \;">English</span></a></li>\n<li><a class="inline_disabled" href="https://
+ www.canva.com/design/DAGwy7D_k2I/o3kn-M4bWCF3MAGjX69xKQ/view?utm_content=D
+ AGwy7D_k2I&amp\;utm_campaign=designshare&amp\;utm_medium=link2&amp\;utm_so
+ urce=uniquelinks&amp\;utlId=h9aa27997cc" target="_blank"><span style="font
+ -size: 18pt\;">Español</span></a></li>\n</ul>
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20250824T150600Z
+UID:event-assignment-978636
+DTSTART:20250828T020000Z
+DTEND:20250828T020000Z
+CLASS:PUBLIC
+DESCRIPTION:[Assignment Information] (https://github.com/narmstro2020/04_So
+ ftware_Development_Capstone_Hour_1_25-26/tree/master/03_Basics%20of%20Reac
+ tJS/10_Project%20%238%20Build%20Day)
+SEQUENCE:0
+SUMMARY:Project 08 - Personal Profile Card [Software Development Capstone -
+  (25-26)]
+URL;VALUE=URI:https://warren.instructure.com/calendar?include_contexts=cour
+ se_56555&month=08&year=2025#assignment_978636
+X-ALT-DESC;FMTTYPE=text/html:<p><a class="inline_disabled" href="https://gi
+ thub.com/narmstro2020/04_Software_Development_Capstone_Hour_1_25-26/tree/m
+ aster/03_Basics%20of%20ReactJS/10_Project%20%238%20Build%20Day" target="_b
+ lank">Assignment Information</a></p>\n
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20250717T163400Z
+UID:event-calendar-event-14361
+DTSTART;VALUE=DATE;VALUE=DATE:20250901
+CLASS:PUBLIC
+LOCATION:
+SEQUENCE:0
+SUMMARY:Labor Day - No School
+URL;VALUE=URI:https://warren.instructure.com/calendar?include_contexts=acco
+ unt_1&month=09&year=2025#calendar_event_14361
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20250822T005200Z
+UID:event-assignment-979665
+DTSTART:20250902T020000Z
+DTEND:20250902T020000Z
+CLASS:PUBLIC
+DESCRIPTION:[Assignment Information] (https://github.com/narmstro2020/04_So
+ ftware_Development_Capstone_Hour_1_25-26/tree/master/03_Basics%20of%20Reac
+ tJS/12_Project%20%239%20Build%20Day)
+SEQUENCE:0
+SUMMARY:Project 09 - Shopping Cart [Software Development Capstone - (25-26)
+ ]
+URL;VALUE=URI:https://warren.instructure.com/calendar?include_contexts=cour
+ se_56555&month=09&year=2025#assignment_979665
+X-ALT-DESC;FMTTYPE=text/html:<p><a class="inline_disabled" href="https://gi
+ thub.com/narmstro2020/04_Software_Development_Capstone_Hour_1_25-26/tree/m
+ aster/03_Basics%20of%20ReactJS/12_Project%20%239%20Build%20Day" target="_b
+ lank">Assignment Information</a></p>\n
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20250717T163500Z
+UID:event-calendar-event-14362
+DTSTART;VALUE=DATE;VALUE=DATE:20250902
+CLASS:PUBLIC
+LOCATION:
+SEQUENCE:0
+SUMMARY:Staff Professional Development Day - eLearning Day
+URL;VALUE=URI:https://warren.instructure.com/calendar?include_contexts=acco
+ unt_1&month=09&year=2025#calendar_event_14362
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20250717T163600Z
+UID:event-calendar-event-14363
+DTSTART;VALUE=DATE;VALUE=DATE:20251003
+CLASS:PUBLIC
+LOCATION:
+SEQUENCE:0
+SUMMARY:K-12/Ren Parent/Teacher Conference Day - No School
+URL;VALUE=URI:https://warren.instructure.com/calendar?include_contexts=acco
+ unt_1&month=10&year=2025#calendar_event_14363
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20250717T162200Z
+UID:event-calendar-event-14355
+DTSTART:20251006T040000Z
+DTEND:20251011T040000Z
+CLASS:PUBLIC
+LOCATION:
+SEQUENCE:0
+SUMMARY:Fall Break - No School
+URL;VALUE=URI:https://warren.instructure.com/calendar?include_contexts=acco
+ unt_1&month=10&year=2025#calendar_event_14355
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20250717T162200Z
+UID:event-calendar-event-14358
+DTSTART:20251013T040000Z
+DTEND:20251018T040000Z
+CLASS:PUBLIC
+LOCATION:
+SEQUENCE:0
+SUMMARY:Fall Break - No School
+URL;VALUE=URI:https://warren.instructure.com/calendar?include_contexts=acco
+ unt_1&month=10&year=2025#calendar_event_14358
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20250717T163700Z
+UID:event-calendar-event-14364
+DTSTART;VALUE=DATE;VALUE=DATE:20251104
+CLASS:PUBLIC
+LOCATION:
+SEQUENCE:0
+SUMMARY:Staff Professional Development Day - eLearning Day
+URL;VALUE=URI:https://warren.instructure.com/calendar?include_contexts=acco
+ unt_1&month=11&year=2025#calendar_event_14364
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20250717T163700Z
+UID:event-calendar-event-14365
+DTSTART:20251126T050000Z
+DTEND:20251129T050000Z
+CLASS:PUBLIC
+LOCATION:
+SEQUENCE:0
+SUMMARY:Thanksgiving Break - No School
+URL;VALUE=URI:https://warren.instructure.com/calendar?include_contexts=acco
+ unt_1&month=11&year=2025#calendar_event_14365
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20250717T163900Z
+UID:event-calendar-event-14366
+DTSTART:20251218T050000Z
+DTEND:20251220T050000Z
+CLASS:PUBLIC
+LOCATION:
+SEQUENCE:0
+SUMMARY:Early Dismissal - WCHS/WCC 12:30
+URL;VALUE=URI:https://warren.instructure.com/calendar?include_contexts=acco
+ unt_1&month=12&year=2025#calendar_event_14366
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20250717T163900Z
+UID:event-calendar-event-14367
+DTSTART:20251222T050000Z
+DTEND:20251227T050000Z
+CLASS:PUBLIC
+LOCATION:
+SEQUENCE:0
+SUMMARY:Winter Break - No School
+URL;VALUE=URI:https://warren.instructure.com/calendar?include_contexts=acco
+ unt_1&month=12&year=2025#calendar_event_14367
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20250717T163900Z
+UID:event-calendar-event-14368
+DTSTART:20251229T050000Z
+DTEND:20260103T050000Z
+CLASS:PUBLIC
+LOCATION:
+SEQUENCE:0
+SUMMARY:Winter Break - No School
+URL;VALUE=URI:https://warren.instructure.com/calendar?include_contexts=acco
+ unt_1&month=12&year=2025#calendar_event_14368
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20250717T164000Z
+UID:event-calendar-event-14369
+DTSTART;VALUE=DATE;VALUE=DATE:20260105
+CLASS:PUBLIC
+LOCATION:
+SEQUENCE:0
+SUMMARY:Staff Professional Development Day - No School
+URL;VALUE=URI:https://warren.instructure.com/calendar?include_contexts=acco
+ unt_1&month=01&year=2026#calendar_event_14369
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20250717T164100Z
+UID:event-calendar-event-14370
+DTSTART;VALUE=DATE;VALUE=DATE:20260119
+CLASS:PUBLIC
+LOCATION:
+SEQUENCE:0
+SUMMARY:Martin Luther King\, Jr. Day - No School
+URL;VALUE=URI:https://warren.instructure.com/calendar?include_contexts=acco
+ unt_1&month=01&year=2026#calendar_event_14370
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20250717T164200Z
+UID:event-calendar-event-14371
+DTSTART;VALUE=DATE;VALUE=DATE:20260216
+CLASS:PUBLIC
+LOCATION:
+SEQUENCE:0
+SUMMARY:Presidents' Day - No School for K-9 / eLearning Day for 10-12
+URL;VALUE=URI:https://warren.instructure.com/calendar?include_contexts=acco
+ unt_1&month=02&year=2026#calendar_event_14371
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20250717T164200Z
+UID:event-calendar-event-14372
+DTSTART;VALUE=DATE;VALUE=DATE:20260217
+CLASS:PUBLIC
+LOCATION:
+SEQUENCE:0
+SUMMARY:Staff Professional Development Day - eLearning Day
+URL;VALUE=URI:https://warren.instructure.com/calendar?include_contexts=acco
+ unt_1&month=02&year=2026#calendar_event_14372
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20250717T164400Z
+UID:event-calendar-event-14373
+DTSTART:20260323T040000Z
+DTEND:20260328T040000Z
+CLASS:PUBLIC
+LOCATION:
+SEQUENCE:0
+SUMMARY:Spring Break - No School
+URL;VALUE=URI:https://warren.instructure.com/calendar?include_contexts=acco
+ unt_1&month=03&year=2026#calendar_event_14373
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20250717T164500Z
+UID:event-calendar-event-14374
+DTSTART:20260330T040000Z
+DTEND:20260404T040000Z
+CLASS:PUBLIC
+LOCATION:
+SEQUENCE:0
+SUMMARY:Spring Break - No School
+URL;VALUE=URI:https://warren.instructure.com/calendar?include_contexts=acco
+ unt_1&month=03&year=2026#calendar_event_14374
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20250717T164700Z
+UID:event-calendar-event-14375
+DTSTART;VALUE=DATE;VALUE=DATE:20260521
+CLASS:PUBLIC
+LOCATION:
+SEQUENCE:0
+SUMMARY:Early Dismissal - WCHS/WCC 12:30
+URL;VALUE=URI:https://warren.instructure.com/calendar?include_contexts=acco
+ unt_1&month=05&year=2026#calendar_event_14375
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20250717T164700Z
+UID:event-calendar-event-14376
+DTSTART;VALUE=DATE;VALUE=DATE:20260522
+CLASS:PUBLIC
+LOCATION:
+SEQUENCE:0
+SUMMARY:Last Day for Students - Early Dismissal
+URL;VALUE=URI:https://warren.instructure.com/calendar?include_contexts=acco
+ unt_1&month=05&year=2026#calendar_event_14376
+END:VEVENT
+END:VCALENDAR
